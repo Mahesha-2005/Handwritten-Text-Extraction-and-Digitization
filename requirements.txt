@@ -1,0 +1,9 @@
+# Core OCR engine (torch, torchvision, opencv, etc. are pulled in automatically as core deps)
+python-doctr[viz]>=0.9.0
+
+# Web app framework
+streamlit>=1.0.0
+
+# Text export & translation
+googletrans==4.0.0-rc1
+fpdf2

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Downloaded fonts (large, user-supplied)
+DejaVuSans.ttf
+
+# Downloaded/exported outputs at runtime (not the bundled sample data)
+extracted_text.txt
+extracted_text.pdf
+extracted_text_*.txt
+
+# Pretrained model weights cache (downloaded automatically at runtime, not stored in repo)
+.cache/
+~/.cache/doctr/
